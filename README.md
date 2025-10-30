@@ -108,7 +108,6 @@ UserAuthSystem/
    npm start
    ```
 4. The app will run at **[http://localhost:3000](http://localhost:3000)**
-
 ---
 
 ## 🧩 API Endpoints
@@ -125,12 +124,11 @@ UserAuthSystem/
 * **Password Hashing:** Using BCrypt before storing credentials.
 * **JWT Authentication:** Token-based authentication for secure session management.
 
-
 ## 🖼️ Screenshots (Optional)
+
 ---
 
 ## 🧠 Future Improvements
+
 ---
 
-
-Would you like me to make it **ready for GitHub formatting (with badges, emojis, and section links)** or keep it simple like this version?
