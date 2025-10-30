@@ -1,4 +1,4 @@
-🧑‍💻 User Authentication System
+## 🧑‍💻 User Authentication System
 
 A full-stack web application built as part of a **machine test**.
 This project demonstrates user **registration** and **login** functionality using **React.js**, **ASP.NET Core Web API**, and **Microsoft SQL Server**.
